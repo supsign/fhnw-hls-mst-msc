@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v7
 
       # v2.40.0 -- Release-SHA statt Branch-Commit, damit der Pin reproduzierbar bleibt
-      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
         with:
           php-version: '8.4'
           coverage: none
@@ -39,7 +39,7 @@ jobs:
       - uses: actions/checkout@v7
 
       # v2.40.0 -- Release-SHA statt Branch-Commit, damit der Pin reproduzierbar bleibt
-      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
         with:
           # Laravel 13: PHP 8.3-8.5; composer.lock ist auf Plattform 8.3.0
           # aufgeloest (config.platform.php). 8.3 und 8.5 prueft tests-php-matrix
@@ -90,7 +90,7 @@ jobs:
       - uses: actions/checkout@v7
 
       # v2.40.0 -- Release-SHA statt Branch-Commit, damit der Pin reproduzierbar bleibt
-      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
         with:
           php-version: ${{ matrix.php }}
           extensions: mbstring, dom, curl, zip, gd, pdo_sqlite, sqlite3
@@ -152,7 +152,7 @@ jobs:
       - uses: actions/checkout@v7
 
       # v2.40.0 -- Release-SHA statt Branch-Commit, damit der Pin reproduzierbar bleibt
-      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
         with:
           php-version: ${{ matrix.php }}
           extensions: mbstring, dom, curl, zip, gd, pdo_sqlite, sqlite3, pdo_mysql
