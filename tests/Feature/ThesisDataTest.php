@@ -38,7 +38,8 @@ class ThesisDataTest extends TestCase
     {
         $semester = Semester::create([
             'type' => SemesterType::AutumnStart->value,
-            'start_date' => now()->addMonths(2)->startOfDay(),
+            // Nicht der Monatserste: am 01.01. waere das der 01.03. und damit das Fruehlingssemester, das der Service selbst anlegt.
+            'start_date' => now()->addMonths(2)->startOfMonth()->addDays(14),
         ]);
 
         $this->postJson("/api/thesisdata/{$this->specialization->id}", [
